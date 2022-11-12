@@ -1,0 +1,1 @@
+https://www.malasngoding.com/verifikasi-email-user-laravel/
